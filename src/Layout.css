@@ -1,0 +1,50 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1; /* Takes up all available space on the left */
+  padding: 20px;
+}
+
+.sidebar-right {
+  width: 250px;
+  background-color: #f4f4f4;
+  border-left: 1px solid #ddd;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-image {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 50%; /* Optional: round image */
+}
+
+.sidebar-right ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar-right li {
+  margin-bottom: 15px;
+}
+
+.sidebar-right a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+  display: block;
+  padding: 10px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.sidebar-right a:hover {
+  background-color: #e0e0e0;
+}
