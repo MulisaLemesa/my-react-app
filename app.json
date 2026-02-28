@@ -1,19 +1,14 @@
-
 {
   "expo": {
-    "name": "My React App",
+    "name": "my-react-app",
     "slug": "my-react-app",
     "version": "1.0.0",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+    "experiments": {
+      "baseUrl": "/my-react-app"
     },
-    "platforms": ["ios", "android", "web"],
-    "sdkVersion": "48.0.0", 
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "static"
     }
   }
 }
